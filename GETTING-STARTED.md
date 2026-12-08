@@ -22,7 +22,7 @@ There is also a tiny bit of **JavaScript** (the language that makes pages *do* t
 
 **Easiest way to edit on GitHub:** open the file on github.com, click the pencil icon (Edit), make your change, then click **Commit changes**. A **commit** is a saved snapshot of your change, with a short note about what you did.
 
-**Change the colors:** open `style.css`. The first block, `:root`, has the colors as codes like `#1f4e79`. Search "color picker" on Google to get codes for any color you like.
+**Change the colors:** open `style.css`. The first block, `:root`, has the colors as codes like `#2a3439` (that one is the gunmetal gray background). Search "color picker" on Google to get codes for any color you like.
 
 ## How to see your site
 
