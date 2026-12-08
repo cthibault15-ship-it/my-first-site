@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<!--
+  This is the main page of your website.
+  Grey text like this is a "comment": notes for humans that the browser ignores.
+  Look for the words in [SQUARE BRACKETS] and replace them with your own text.
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- The title shows on the browser tab -->
+  <title>Casey | Petroleum Engineer</title>
+  <!-- This line connects the page to the style file (colors, fonts, layout) -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== TOP MENU ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="logo">Casey</a>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#work">Work</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ===== BIG INTRO BANNER ===== -->
+    <section class="hero">
+      <div class="container">
+        <p class="eyebrow">Petroleum Engineer &middot; Automation</p>
+        <h1>Hi, I'm Casey.</h1>
+        <p class="lead">
+          [Write one or two sentences about what you do. Example: "I work on
+          production automation in the Permian Basin, helping wells run
+          smarter with data."]
+        </p>
+        <a href="#contact" class="button">Get in touch</a>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2>About me</h2>
+        <p>
+          [Tell your story here. Where you went to school, how you got into
+          petroleum engineering, and what you enjoy about automation work.]
+        </p>
+        <p>
+          [Add a second paragraph if you like: hobbies, what you are learning
+          right now, or what you want to build next.]
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== WORK / PROJECTS ===== -->
+    <!-- Each "card" below is one project. Copy a whole <article>...</article> block to add another. -->
+    <section id="work" class="section alt">
+      <div class="container">
+        <h2>Work &amp; projects</h2>
+        <div class="cards">
+          <article class="card">
+            <h3>[Project name]</h3>
+            <p>[What the project was, what you did, and the result.]</p>
+          </article>
+          <article class="card">
+            <h3>[Project name]</h3>
+            <p>[What the project was, what you did, and the result.]</p>
+          </article>
+          <article class="card">
+            <h3>This website</h3>
+            <p>My first coding project, built while learning to use Claude and GitHub.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <!-- Each <li> is one skill "tag". Add, remove, or rename them. -->
+    <section id="skills" class="section">
+      <div class="container">
+        <h2>Skills</h2>
+        <ul class="tags">
+          <li>[Skill 1]</li>
+          <li>[Skill 2]</li>
+          <li>[Skill 3]</li>
+          <li>[Skill 4]</li>
+          <li>[Skill 5]</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact" class="section alt">
+      <div class="container">
+        <h2>Contact</h2>
+        <p>[Add the way you want people to reach you, such as a LinkedIn link.]</p>
+        <!-- To make a clickable link, use: <a href="https://your-link-here">Link text</a> -->
+        <p><a href="#" class="button">[LinkedIn]</a></p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== BOTTOM OF PAGE ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <!-- The little script at the bottom of this file fills in the current year automatically -->
+      <p>&copy; <span id="year"></span> Casey. Built with help from Claude.</p>
+    </div>
+  </footer>
+
+  <!-- A tiny bit of JavaScript (the language that makes pages do things). It puts this year's date in the footer. -->
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
