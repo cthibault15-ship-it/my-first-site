@@ -9,6 +9,7 @@ This is a plain-English guide to the files in this project and how to see your s
 | `index.html` | The **content** of your page: headings, paragraphs, links. HTML is the language browsers read. Browsers always look for a file named `index.html` first. | The well file: what is actually there. |
 | `style.css` | The **look** of your page: colors, fonts, spacing. CSS stands for "Cascading Style Sheets." | The formatting on a report. Same data, different presentation. |
 | `GETTING-STARTED.md` | This guide. `.md` means Markdown, a simple way to write formatted text. GitHub shows it nicely. | A procedure document. |
+| `greeter/` | A small **app**: type your name, get an oilfield phrase. It has its own `index.html`, plus `greeter.css` and `greeter.js`. See `greeter/HOW-IT-WORKS.md`. | A tool on the location, separate from the office. |
 | `README.md` | The front-page description GitHub shows for the repository. | The cover sheet. |
 
 There is also a tiny bit of **JavaScript** (the language that makes pages *do* things) at the bottom of `index.html`. It just puts the current year in the footer.

@@ -1,0 +1,80 @@
+/*
+  Extra styles for the phrase app only.
+  All the colors come from the main style.css (the var(--something) names),
+  so if you change a color there, this page changes too.
+*/
+
+/* Shorter intro banner than the home page */
+.hero-small {
+  padding: 3.5rem 0;
+}
+
+/* Highlight the menu link for the page you are on */
+nav a.active {
+  color: var(--accent-color);
+}
+
+/* The app box. Reuses .card from style.css, plus these tweaks. */
+.app-card {
+  max-width: 640px;
+  padding: 2rem;
+}
+
+.app-card label {
+  display: block;
+  color: var(--muted-text);
+  margin-bottom: 0.5rem;
+}
+
+.app-card .row {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.app-card input {
+  flex: 1;
+  min-width: 180px;
+  padding: 0.75rem 1rem;
+  font-size: 1.1rem;
+  color: var(--text-color);
+  background: var(--header-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+}
+
+/* Amber outline on the box while you type in it */
+.app-card input:focus {
+  outline: none;
+  border-color: var(--accent-color);
+}
+
+/* The main button already looks right from style.css (.button).
+   These lines just make the <button> tag match an <a> button. */
+.app-card button {
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+/* The phrase itself: big, amber bar on the left */
+.phrase {
+  margin: 1.75rem 0 0;
+  font-size: 1.35rem;
+  line-height: 1.5;
+  border-left: 4px solid var(--accent-color);
+  padding-left: 1rem;
+}
+
+/* Hide the phrase area entirely until there is something in it */
+.phrase:empty {
+  display: none;
+}
+
+/* Softer outline-style button for "Give me another one" */
+.button.secondary {
+  margin-top: 1.25rem;
+  background: transparent;
+  color: var(--accent-color);
+  border: 1px solid var(--accent-color);
+}
