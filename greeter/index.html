@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<!--
+  NAME PHRASE APP
+  This page lives in the "greeter" folder, so its web address ends in /greeter/.
+  It has three parts, each in its own file:
+    index.html   -> what is ON the page: the name box, the button, the answer area (this file)
+    greeter.css  -> extra styling just for this app
+    greeter.js   -> the code that reads your name and picks a phrase
+  It also reuses the main site's style.css, so the colors match.
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Oilfield Phrase Generator | Casey</title>
+  <!-- "../" means "go up one folder". style.css sits in the main folder, one level above this one. -->
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="greeter.css">
+</head>
+<body>
+
+  <!-- ===== TOP MENU (same as the main page, but links point back up a folder) ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../" class="logo">Casey</a>
+      <nav>
+        <a href="../#about">About</a>
+        <a href="../#work">Work</a>
+        <a href="./" class="active">App</a>
+        <a href="../#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== INTRO BANNER ===== -->
+    <section class="hero hero-small">
+      <div class="container">
+        <p class="eyebrow">App &middot; Just for fun</p>
+        <h1>Oilfield phrase generator</h1>
+        <p class="lead">Type your name, hit the button, and get an oilfield one-liner made just for you.</p>
+      </div>
+    </section>
+
+    <!-- ===== THE APP ===== -->
+    <section class="section">
+      <div class="container">
+        <div class="card app-card">
+
+          <!--
+            A <form> groups the box and the button. Using a form means pressing
+            Enter works the same as clicking the button.
+            id="..." gives each piece a name so greeter.js can find it.
+          -->
+          <form id="name-form">
+            <label for="name-input">Your name</label>
+            <div class="row">
+              <input id="name-input" type="text" placeholder="e.g. Casey" maxlength="40" autocomplete="given-name">
+              <button type="submit" class="button">Get my phrase</button>
+            </div>
+          </form>
+
+          <!-- The phrase appears here. It starts empty; greeter.js fills it in. -->
+          <p id="phrase" class="phrase" aria-live="polite"></p>
+
+          <!-- Hidden until the first phrase shows up -->
+          <button id="again" type="button" class="button secondary" hidden>Give me another one</button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Casey. Built with help from Claude.</p>
+    </div>
+  </footer>
+
+  <!-- Load the code LAST, so the page above already exists when the code runs. -->
+  <script src="greeter.js"></script>
+</body>
+</html>
