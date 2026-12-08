@@ -5,11 +5,17 @@
 */
 
 :root {
-  --main-color: #1f4e79;     /* deep blue: buttons, links, top banner */
-  --accent-color: #e8a33d;   /* amber: small highlights */
-  --text-color: #1e2329;     /* almost black: body text */
-  --light-bg: #f4f6f8;       /* light gray: every other section */
-  --white: #ffffff;
+  /* Dark "gunmetal gray" theme */
+  --page-bg: #2a3439;        /* gunmetal gray: main page background */
+  --alt-bg: #232c31;         /* slightly darker gray: every other section */
+  --header-bg: #1c2327;      /* darkest gray: top menu, intro banner, footer */
+  --card-bg: #34414a;        /* lighter gray: project cards and skill tags */
+  --border-color: #46545e;   /* thin lines between things */
+  --text-color: #e6eaed;     /* off-white: body text */
+  --muted-text: #aab5bd;     /* softer gray text: footer */
+  --link-color: #8fb8de;     /* light steel blue: links */
+  --accent-color: #e8a33d;   /* amber: buttons and highlights */
+  --button-text: #1c2327;    /* dark text on the amber buttons */
 }
 
 /* Basic reset so every browser starts the same */
@@ -27,7 +33,7 @@ body {
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   color: var(--text-color);
   line-height: 1.6;
-  background: var(--white);
+  background: var(--page-bg);
 }
 
 /* Keeps content from stretching too wide on big screens */
@@ -38,15 +44,15 @@ body {
 }
 
 a {
-  color: var(--main-color);
+  color: var(--link-color);
 }
 
 /* ----- Top menu ----- */
 .site-header {
   position: sticky;
   top: 0;
-  background: var(--white);
-  border-bottom: 1px solid #e3e7eb;
+  background: var(--header-bg);
+  border-bottom: 1px solid var(--border-color);
   z-index: 10;
 }
 
@@ -59,6 +65,7 @@ a {
 }
 
 .logo {
+  color: var(--text-color);
   font-weight: 700;
   font-size: 1.25rem;
   text-decoration: none;
@@ -71,14 +78,15 @@ nav a {
 }
 
 nav a:hover {
-  color: var(--main-color);
+  color: var(--accent-color);
 }
 
 /* ----- Big intro banner ----- */
 .hero {
-  background: var(--main-color);
-  color: var(--white);
+  background: var(--header-bg);
+  color: var(--text-color);
   padding: 6rem 0;
+  border-bottom: 3px solid var(--accent-color);
 }
 
 .eyebrow {
@@ -105,7 +113,7 @@ nav a:hover {
 .button {
   display: inline-block;
   background: var(--accent-color);
-  color: var(--text-color);
+  color: var(--button-text);
   padding: 0.75rem 1.5rem;
   border-radius: 6px;
   font-weight: 600;
@@ -122,7 +130,7 @@ nav a:hover {
 }
 
 .section.alt {
-  background: var(--light-bg);
+  background: var(--alt-bg);
 }
 
 .section h2 {
@@ -143,11 +151,11 @@ nav a:hover {
 }
 
 .card {
-  background: var(--white);
+  background: var(--card-bg);
   border-radius: 10px;
   padding: 1.5rem;
   border-top: 4px solid var(--accent-color);
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.35);
 }
 
 .card h3 {
@@ -163,16 +171,17 @@ nav a:hover {
 }
 
 .tags li {
-  background: var(--light-bg);
-  border: 1px solid #d5dbe1;
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
   border-radius: 999px;
   padding: 0.4rem 1rem;
 }
 
 /* ----- Footer ----- */
 .site-footer {
-  background: var(--text-color);
-  color: #c9d1d9;
+  background: var(--header-bg);
+  color: var(--muted-text);
+  border-top: 1px solid var(--border-color);
   padding: 2rem 0;
   text-align: center;
   font-size: 0.9rem;
