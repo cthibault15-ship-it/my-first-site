@@ -78,3 +78,12 @@ nav a.active {
   color: var(--accent-color);
   border: 1px solid var(--accent-color);
 }
+
+/* When opened from the iPhone home screen, the page fills the whole screen,
+   including behind the clock and battery icons. This padding pushes the menu
+   down so it doesn't hide behind them. (On a normal browser it adds nothing.) */
+@media (display-mode: standalone) {
+  .site-header {
+    padding-top: env(safe-area-inset-top);
+  }
+}

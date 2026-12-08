@@ -11,11 +11,28 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>Oilfield Phrase Generator | Casey</title>
   <!-- "../" means "go up one folder". style.css sits in the main folder, one level above this one. -->
   <link rel="stylesheet" href="../style.css">
   <link rel="stylesheet" href="greeter.css">
+
+  <!--
+    ===== "INSTALL AS AN APP" SETTINGS =====
+    These lines are what let you put this page on your phone's home screen like a real app.
+    manifest.webmanifest -> the app's name, colors, and icons (the "app ID card")
+    apple-touch-icon     -> the picture iPhone uses for the home screen icon
+    apple-mobile-web-app -> tells iPhone to open it full screen, without Safari's address bar
+    theme-color          -> the color of the phone's top status bar area
+  -->
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Phrases">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="theme-color" content="#1c2327">
 </head>
 <body>
 
@@ -80,5 +97,15 @@
 
   <!-- Load the code LAST, so the page above already exists when the code runs. -->
   <script src="greeter.js"></script>
+
+  <!--
+    Turn on offline mode: ask the browser to start the service worker in sw.js.
+    The "if" check skips this on browsers that don't support it, so nothing breaks.
+  -->
+  <script>
+    if ("serviceWorker" in navigator) {
+      navigator.serviceWorker.register("sw.js");
+    }
+  </script>
 </body>
 </html>

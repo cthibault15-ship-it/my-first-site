@@ -36,3 +36,7 @@ Think of it like a simple control loop: **input, logic, output.**
 - **See it without GitHub:** download the repo as a ZIP, unzip it, and double-click `greeter/index.html`.
 
 If something breaks after an edit, the usual cause is a missing quote or comma in the list. In Chrome, press F12 and look at the **Console** tab: it shows the line with the error.
+
+## Install it on your phone
+
+This app is also a PWA, so you can put it on your iPhone home screen and use it offline. Steps and an explanation of the extra files are in [INSTALL-ON-IPHONE.md](INSTALL-ON-IPHONE.md).
